@@ -1,0 +1,12 @@
+{
+  "player_count": 57,
+  "team_count": 2,
+  "ball_stats": {
+    "total_distance": 0.0,
+    "average_speed": 0.0,
+    "max_speed": 0.0,
+    "possession_changes": 0,
+    "field_coverage": 0.0
+  },
+  "error": "keys must be str, int, float, bool or None, not int32"
+}

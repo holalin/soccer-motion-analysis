@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.vscode/
+.idea/
+
+# Large generated videos & caches
+output_videos/*.avi
+output_videos/*.mp4
+stubs/*.pkl
+stubs/*.bak
+*.bak
+
+# OS files
+.DS_Store
+Thumbs.db

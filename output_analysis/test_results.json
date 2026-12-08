@@ -1,0 +1,32 @@
+{
+  "原始配置": {
+    "accuracy": 44.82549984981897,
+    "processing_time": 0.0,
+    "params": {
+      "frame_window": 10,
+      "smoothing_window": 3,
+      "max_corners": 100,
+      "quality_level": 0.3
+    }
+  },
+  "平衡配置": {
+    "accuracy": 84.59989993598415,
+    "processing_time": 0.0,
+    "params": {
+      "frame_window": 5,
+      "smoothing_window": 7,
+      "max_corners": 200,
+      "quality_level": 0.2
+    }
+  },
+  "高精度配置": {
+    "accuracy": 100,
+    "processing_time": 0.0,
+    "params": {
+      "frame_window": 3,
+      "smoothing_window": 9,
+      "max_corners": 300,
+      "quality_level": 0.15
+    }
+  }
+}
